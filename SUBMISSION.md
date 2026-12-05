@@ -14,13 +14,8 @@
 
 
 
-\*\*GitHub Repository Link:\*\* To be added
-
-
-
-\*\*Target Commit Hash:\*\* To be added
-
-
+GitHub Repository Link: https://github.com/mandangimrudhula-tech/voice-agent-safety
+Target Commit Hash: Frozen SHA will be provided separately to the campus coordinator.
 
 \## 1. Problem Definition
 
