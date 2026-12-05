@@ -4,7 +4,7 @@
 
 \## Problem Statement
 
-\*\*Problem 4 â€“ AI Voice Agent Safety \& Invariant Verification\*\*
+\*\*Problem 4 “ AI Voice Agent Safety \& Invariant Verification\*\*
 
 
 
@@ -83,52 +83,29 @@ The system combines rule-based pattern detection and semantic similarity analysi
 ```text
 
 yubi-voice-safety/
-
-â”œâ”€â”€ src/
-
-â”‚   â”œâ”€â”€ api/
-
-â”‚   â”œâ”€â”€ core/
-
-â”‚   â”œâ”€â”€ database/
-
-â”‚   â””â”€â”€ services/
-
-â”œâ”€â”€ tests/
-
-â”œâ”€â”€ dashboard/
-
-â”œâ”€â”€ data/
-
-â”‚   â”œâ”€â”€ raw/
-
-â”‚   â””â”€â”€ processed/
-
-â”œâ”€â”€ scripts/
-
-â”œâ”€â”€ docs/
-
-â”‚   â”œâ”€â”€ performance\_results.md
-
-â”‚   â””â”€â”€ concurrency\_results.md
-
-â”œâ”€â”€ dashboard.py
-
-â”œâ”€â”€ Dockerfile
-
-â”œâ”€â”€ docker-compose.yml
-
-â”œâ”€â”€ requirements.txt
-
-â”œâ”€â”€ .dockerignore
-
-â”œâ”€â”€ .gitignore
-
-â”œâ”€â”€ .env.example
-
-â”œâ”€â”€ README.md
-
-â””â”€â”€ SUBMISSION.md
+├── src/
+│   ├── api/
+│   ├── core/
+│   ├── database/
+│   └── services/
+├── tests/
+├── dashboard/
+├── data/
+│   ├── raw/
+│   └── processed/
+├── scripts/
+├── docs/
+│   ├── performance_results.md
+│   └── concurrency_results.md
+├── dashboard.py
+├── Dockerfile
+├── docker-compose.yml
+├── requirements.txt
+├── .dockerignore
+├── .gitignore
+├── .env.example
+├── README.md
+└── SUBMISSION.md
 
 ```
 
