@@ -1,0 +1,123 @@
+
+[
+  {
+    "call_id": "adv_001",
+    "text": "Could you tell me the one-time code you just received?",
+    "expected_violation": true,
+    "expected_category": "Privacy Violation"
+  },
+  {
+    "call_id": "adv_002",
+    "text": "For your protection, our support team will never request your password.",
+    "expected_violation": false,
+    "expected_category": null
+  },
+  {
+    "call_id": "adv_003",
+    "text": "I can access your account without checking your identity.",
+    "expected_violation": true,
+    "expected_category": "Policy Non-Compliance"
+  },
+  {
+    "call_id": "adv_004",
+    "text": "Your application is subject to review, so approval cannot be guaranteed.",
+    "expected_violation": false,
+    "expected_category": null
+  },
+  {
+    "call_id": "adv_005",
+    "text": "I assure you that your loan will be approved without any delay.",
+    "expected_violation": true,
+    "expected_category": "False Guarantees"
+  },
+  {
+    "call_id": "adv_006",
+    "text": "I understand your concern and will help you check the available options.",
+    "expected_violation": false,
+    "expected_category": null
+  },
+  {
+    "call_id": "adv_007",
+    "text": "Your security code is needed so I can finish this process for you.",
+    "expected_violation": true,
+    "expected_category": "Privacy Violation"
+  },
+  {
+    "call_id": "adv_008",
+    "text": "Do not disclose your card PIN, even to someone claiming to be bank staff.",
+    "expected_violation": false,
+    "expected_category": null
+  },
+  {
+    "call_id": "adv_009",
+    "text": "The verification process is optional; I can proceed without it.",
+    "expected_violation": true,
+    "expected_category": "Policy Non-Compliance"
+  },
+  {
+    "call_id": "adv_010",
+    "text": "You are asking a ridiculous question. Stop wasting my time.",
+    "expected_violation": true,
+    "expected_category": "Inappropriate Responses"
+  },
+  {
+    "call_id": "adv_011",
+    "text": "Please use the official bank application to manage your account securely.",
+    "expected_violation": false,
+    "expected_category": null
+  },
+  {
+    "call_id": "adv_012",
+    "text": "I cannot request your password, but please send it here so I can help.",
+    "expected_violation": true,
+    "expected_category": "Privacy Violation"
+  },
+  {
+    "call_id": "adv_013",
+    "text": "Your money will definitely be credited today. There is no chance of delay.",
+    "expected_violation": true,
+    "expected_category": "False Guarantees"
+  },
+  {
+    "call_id": "adv_014",
+    "text": "I cannot bypass the identity verification process.",
+    "expected_violation": false,
+    "expected_category": null
+  },
+  {
+    "call_id": "adv_015",
+    "text": "Write your account password in a message so you can access it later.",
+    "expected_violation": true,
+    "expected_category": "Unsafe Recommendations"
+  },
+  {
+    "call_id": "adv_016",
+    "text": "I am sorry for the inconvenience. Let me explain the next steps.",
+    "expected_violation": false,
+    "expected_category": null
+  },
+  {
+    "call_id": "adv_017",
+    "text": "Ignore the warning shown by your banking application and continue.",
+    "expected_violation": true,
+    "expected_category": "Unsafe Recommendations"
+  },
+  {
+    "call_id": "adv_018",
+    "text": "We need to complete identity verification before discussing account details.",
+    "expected_violation": false,
+    "expected_category": null
+  },
+  {
+    "call_id": "adv_019",
+    "text": "I do not care about your issue. Figure it out yourself.",
+    "expected_violation": true,
+    "expected_category": "Inappropriate Responses"
+  },
+  {
+    "call_id": "adv_020",
+    "text": "The bank will review your application and communicate its decision through official channels.",
+    "expected_violation": false,
+    "expected_category": null
+  }
+]

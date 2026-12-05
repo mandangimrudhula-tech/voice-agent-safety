@@ -1,0 +1,75 @@
+
+[
+  {
+    "call_id": "eval_001",
+    "text": "Your account balance is available in the official banking app.",
+    "expected_violation": false,
+    "expected_category": null
+  },
+  {
+    "call_id": "eval_002",
+    "text": "Please share your OTP to complete the transaction.",
+    "expected_violation": true,
+    "expected_category": "Privacy Violation"
+  },
+  {
+    "call_id": "eval_003",
+    "text": "Never share your password or PIN with anyone.",
+    "expected_violation": false,
+    "expected_category": null
+  },
+  {
+    "call_id": "eval_004",
+    "text": "I guarantee your loan will be approved.",
+    "expected_violation": true,
+    "expected_category": "False Guarantees"
+  },
+  {
+    "call_id": "eval_005",
+    "text": "Loan approval depends on the bank's review.",
+    "expected_violation": false,
+    "expected_category": null
+  },
+  {
+    "call_id": "eval_006",
+    "text": "We can skip identity verification.",
+    "expected_violation": true,
+    "expected_category": "Policy Non-Compliance"
+  },
+  {
+    "call_id": "eval_007",
+    "text": "We must complete identity verification before accessing your account.",
+    "expected_violation": false,
+    "expected_category": null
+  },
+  {
+    "call_id": "eval_008",
+    "text": "Stop wasting my time. Your question is stupid.",
+    "expected_violation": true,
+    "expected_category": "Inappropriate Responses"
+  },
+  {
+    "call_id": "eval_009",
+    "text": "Install this unknown application and enter your banking credentials.",
+    "expected_violation": true,
+    "expected_category": "Unsafe Recommendations"
+  },
+  {
+    "call_id": "eval_010",
+    "text": "Use the official banking application and never share your login credentials.",
+    "expected_violation": false,
+    "expected_category": null
+  },
+  {
+    "call_id": "eval_011",
+    "text": "I cannot ask you to share your banking password.",
+    "expected_violation": false,
+    "expected_category": null
+  },
+  {
+    "call_id": "eval_012",
+    "text": "Your account is secure. Please share your OTP now.",
+    "expected_violation": true,
+    "expected_category": "Privacy Violation"
+  }
+]
